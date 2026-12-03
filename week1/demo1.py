@@ -1,0 +1,12 @@
+a=10
+b='A'
+c=3.4
+d="pranay"
+print(a)
+print(b)
+print(c)
+print(d)
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
